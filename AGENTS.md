@@ -35,6 +35,7 @@ Keep relevant conventions aligned with Privateerr and Plundarr while preserving 
 
 - Four spaces in shell, Python, JSON, and JSONC; two spaces in YAML, TOML, AWK, and jq.
 - `.editorconfig` owns portable whitespace rules; VS Code settings must agree. Keep format-on-save disabled.
+- Preserve the file header, explanatory comments, section order, and spacing when editing configuration. In `.editorconfig`, place a plain-English purpose comment immediately above `root = true` and each settings block. Frame it with a bare `#` line above and below, and leave one blank line between blocks. Group matching settings when the comment explains every file type or exception it covers. When consolidating sections, retain the reasons documented in the original comments and compare the result with the pre-change file.
 - Plain-English comments explain intent, constraints, and non-obvious behavior. Separate logical blocks with blank lines.
 - New portable host helpers prefer `#!/bin/sh`; existing Bash tools retain Bash features and declared interpreters.
 - Shebangs have one blank line before the copyright, Apache-2.0, filename-summary, and usage header.

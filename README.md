@@ -2,7 +2,7 @@
 
 Small shell, Python, and macOS Automator tools for media libraries, document imports, and system conveniences. A little interdimensional chaos belongs in the jokes; your files deserve predictable behavior.
 
-[![License](https://img.shields.io/github/license/scottgigawatt/scripts)](LICENSE) [![Validation](https://github.com/scottgigawatt/scripts/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/scottgigawatt/scripts/actions/workflows/validate-pr.yml) [![Discord](https://img.shields.io/discord/1403601106315116626?label=HADES&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/BpEGzWwGYf)
+[![License](https://img.shields.io/github/license/scottgigawatt/scripts)](LICENSE) [![Validation](https://github.com/scottgigawatt/scripts/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/scottgigawatt/scripts/actions/workflows/validate-pr.yml) [![🔥HADES🔥 Discord](https://img.shields.io/discord/1403601106315116626?label=%F0%9F%94%A5HADES%F0%9F%94%A5&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/BpEGzWwGYf)
 
 ## Choose a tool
 

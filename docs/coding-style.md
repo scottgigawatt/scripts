@@ -16,7 +16,7 @@ Project-owned scripts and configuration-style files carry copyright, Apache-2.0 
 #!/bin/sh
 
 #
-# Copyright 2025-2026 Scott Gigawatt
+# Copyright 2025-2027 Scott Gigawatt
 #
 # Licensed under the Apache License, Version 2.0.
 #
